@@ -40,8 +40,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add power-ups
+2. Add more maps
+3. Add background music
+4. A form of a roadblock for difficulty
+5. Extra mode
