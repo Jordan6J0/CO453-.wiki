@@ -35,7 +35,7 @@ The majority of the marks > 70% are for a simple working game.
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
-https://github.com/Jordan6J0/CO453-/blob/master/ConsoleAppProject/App05/sk%201.PNG
+(https://github.com/Jordan6J0/CO453-/blob/master/ConsoleAppProject/App05/sk%201.PNG)
 https://github.com/Jordan6J0/CO453-/blob/master/ConsoleAppProject/App05/sk%202.PNG
 https://github.com/Jordan6J0/CO453-/blob/master/ConsoleAppProject/App05/SK%203.PNG
 https://github.com/Jordan6J0/CO453-/blob/master/ConsoleAppProject/App05/sk%204.PNG
